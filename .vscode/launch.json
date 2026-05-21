@@ -1,0 +1,24 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "swf",
+            "request": "launch",
+            "name": "AIR desktop: Build debug & launch",
+            "profile": "extendedDesktop",
+            "preLaunchTask": "ActionScript: compile debug - asconfig.json",
+            "args": ["-keep-as3-metadata Inspectable"]
+        },
+        {
+            "type": "swf",
+            "request": "launch",
+            "name": "AIR iOS Simulator: Build debug & launch",
+            "profile": "mobileDevice",
+            "preLaunchTask": "ActionScript: compile debug - asconfig.json",
+            "args": ["-keep-as3-metadata Inspectable"]
+        }
+    ]
+}

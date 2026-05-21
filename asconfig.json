@@ -1,0 +1,38 @@
+{
+	"config": "airmobile",
+	"mainClass": "Test",
+	"compilerOptions": {
+		"advanced-telemetry": true,
+		"output": "bin/test.swf",
+		"library-path": [],
+		"source-path": [
+			"src"
+		],
+		"default-size": {
+			"width": 1200,
+			"height": 800
+		}
+	},
+	"application": "application.xml",
+	"files": [
+		"src/Test.as"
+	],
+	"airOptions": {
+		"windows": {
+			"target": "native"
+		},
+		"mac": {
+			"target": "native"
+		},
+		"ios_simulator": {
+			"target": "ipa-debug-interpreter-simulator",
+			"platformsdk": "/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.4.sdk",
+			"output": "bin/test-simulator.ipa",
+			"signingOptions": {
+				"storetype": "pkcs12",
+				"keystore": "certs/ios_development.p12",
+				"provisioning-profile": "certs/ios_simulator.mobileprovision"
+			}
+		}
+	}
+}
